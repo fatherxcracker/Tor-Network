@@ -54,11 +54,11 @@ The following steps describe our planned setup. Exact commands and configuration
 - **Operating System:** Ubuntu Linux
 - **Server Name:** rice-and-crackers
 - **Relay IP Address / Hostname:** 37.27.9.126
-- **Relay Nickname:** To be configured
-- **ORPort:** To be configured 
+- **Relay Nickname:** 
+- **ORPort:** 
 - **Relay Type:** Non-exit middle relay
 - **Monitoring Tool:** Nyx
-- **Network Status:** Not yet connected to the Tor network
+- **Network Status:** Connected to Tor
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
