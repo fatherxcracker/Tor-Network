@@ -54,8 +54,8 @@ The following steps describe our planned setup. Exact commands and configuration
 - **Operating System:** Ubuntu Linux
 - **Server Name:** rice-and-crackers
 - **Relay IP Address / Hostname:** 37.27.9.126
-- **Relay Nickname:** 
-- **ORPort:** 
+- **Relay Nickname:** RiceAndCracker
+- **ORPort:** 9001
 - **Relay Type:** Non-exit middle relay
 - **Monitoring Tool:** Nyx
 - **Network Status:** Connected to Tor
